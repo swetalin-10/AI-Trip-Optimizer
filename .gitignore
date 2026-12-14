@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+*.log
+
+# Private notes kept on the laptop only
+local_docs/
+
+# Planning documents stay local
+docs/*.md
